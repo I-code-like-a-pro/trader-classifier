@@ -1,0 +1,315 @@
+message,label,source
+I sell 3 bag rice 45k,sale,seed
+sold two cartons of indomie,sale,seed
+customer buy 5 tubers of yam,sale,seed
+I don sell all the tomatoes,sale,seed
+sold one gown for 12000,sale,seed
+she bought 4 crates of egg from me,sale,seed
+I sell fish 8k today,sale,seed
+made 20000 from drinks,sale,seed
+customer pay me 3k for pepper,sale,seed
+I sold 6 loaves of bread,sale,seed
+one man buy my last bag of beans,sale,seed
+collected 15k for the shoes I sold,sale,seed
+I don sell garri finish,sale,seed
+sold phone charger 2500,sale,seed
+my customer bought palm oil 7000,sale,seed
+I buy fuel 10k,expense,seed
+paid transport 1500,expense,seed
+bought 10 bags of rice for my shop,expense,seed
+I pay shop rent 50000,expense,seed
+spent 3k on nylon bags,expense,seed
+I don buy new stock,expense,seed
+paid the boy that offload goods 2000,expense,seed
+bought diesel for generator,expense,seed
+I pay market levy 500,expense,seed
+restocked drinks for 30k,expense,seed
+paid NEPA bill 8000,expense,seed
+I buy kerosene 1200,expense,seed
+spent 4000 repairing my freezer,expense,seed
+I pay my sales girl 25000,expense,seed
+bought new weighing scale 9k,expense,seed
+good morning,other,seed
+how much be rice now,other,seed
+rain too much today,other,seed
+I go close early,other,seed
+do you have change,other,seed
+my customer never come,other,seed
+what is the price of yam,other,seed
+thank you very much,other,seed
+market was slow,other,seed
+abeg call me later,other,seed
+who dey there,other,seed
+I dey come,other,seed
+when will the goods arrive,other,seed
+happy new month,other,seed
+the road is bad today,other,seed
+I sell 5 cup of rice 3500,sale,generated
+sold 2 bags of cement today,sale,generated
+I don sell 3 basket tomato,sale,generated
+customer buy 4 wrap of fufu,sale,generated
+my customer bought 2 cartons of noodles 14k,sale,generated
+one woman buy crayfish 2500,sale,generated
+a man bought 3 shirts from me,sale,generated
+dem buy all my akara this morning,sale,generated
+I sell akara 1800,sale,generated
+sold pure water 4 bags,sale,generated
+customer pay 6000 for the wig,sale,generated
+received 12k for two pairs of slippers,sale,generated
+I collect 9000 for yam wey I sell,sale,generated
+made 45k from clothes today,sale,generated
+made 3500 from recharge cards,sale,generated
+e don buy 2 crate of minerals,sale,generated
+madam bought 10 wraps of amala,sale,generated
+somebody just buy the last fridge,sale,generated
+sold my old stock of bags for 30k,sale,generated
+I sell am 5k,sale,generated
+I sell am for 700 naira,sale,generated
+sold on credit: 3 bags of rice to mama Ngozi shop,sale,generated
+she carry 2 carton fish on credit,sale,generated
+he go pay later for the 5 tubers wey he carry,sale,generated
+customer don pay me the balance for the generator,sale,generated
+the man wey owe me don pay 4000 for the cloth,sale,generated
+I received transfer of 25000 for goods,sale,generated
+alert enter 8500 for the hair I sold,sale,generated
+POS payment 3200 for provisions,sale,generated
+customer paid cash 1500 for bread,sale,generated
+I sell 1 goat 85k,sale,generated
+sold two big fish 9k,sale,generated
+"supplied 20 loaves to the school canteen, they paid",sale,generated
+delivered 50 sachets of zobo and collected money,sale,generated
+"I don supply egg to the hotel, 36k",sale,generated
+sold firewood 1000,sale,generated
+I sel 3 tin of milk,sale,generated
+sol 2 paint of garri 4k,sale,generated
+custmer buy 6 sachet of detergent,sale,generated
+I don sell pepper finish,sale,generated
+"market good today, I sell plenty fish",sale,generated
+I sell kerosene 5 litres,sale,generated
+sold petrol in bottles 6000,sale,generated
+she buy ankara 3 yards 7500,sale,generated
+boy bought biro and exercise book 900,sale,generated
+I sold phone to student for 40k,sale,generated
+traded out 4 baskets of onions,sale,generated
+dispose the remaining banana for 2k,sale,generated
+I sell half bag of beans,sale,generated
+"one crate of egg gone, 4800 collected",sale,generated
+barbed 5 heads today 5000,sale,generated
+plaited hair for one customer 8k,sale,generated
+"I sew gown for woman, she pay 15k",sale,generated
+fixed a phone screen and customer paid 18000,sale,generated
+"washed two cars, got 3000",sale,generated
+e pay me 2k for the repair,sale,generated
+took order and deposit of 10k for cake,sale,generated
+customer deposit 5k for the shoe,sale,generated
+I sell suya 12k this night,sale,generated
+collected money for 30 cups of kunu,sale,generated
+sold 2 mattress,sale,generated
+I don sell the sewing machine,sale,generated
+my shop boy sold 7 bulbs,sale,generated
+we sold 100 blocks today,sale,generated
+clients paid 20000 for printing,sale,generated
+I printed flyers for a church and they paid 25k,sale,generated
+sold snacks worth 6500,sale,generated
+customer come buy groundnut oil 2 bottle,sale,generated
+"abeg record am, I sell rice 2k",sale,generated
+note say I sell 3 slipper 4500,sale,generated
+"2 wrapper don go, 11k",sale,generated
+"okpa finish, I make 3k",sale,generated
+oga buy 2 tyre from me,sale,generated
+she order 4 plates of food and pay,sale,generated
+I sell indomie and egg to 6 people,sale,generated
+the woman buy stockfish worth 13k,sale,generated
+I buy 2 bags of cement to resell,expense,generated
+bought 5 basket tomato from farm,expense,generated
+I don buy 3 carton fish,expense,generated
+paid supplier 80k for noodles,expense,generated
+I pay for goods 45000,expense,generated
+sent 30k to my distributor,expense,generated
+transfer 12500 to the egg man,expense,generated
+I buy yam from village 60k,expense,generated
+purchased 20 crates of minerals,expense,generated
+restocked my shop with 15k provisions,expense,generated
+I don pay the man wey supply me pepper,expense,generated
+I pay my debt 7000 to the wholesaler,expense,generated
+paid back the loan 10k,expense,generated
+contributed 5000 to market union,expense,generated
+I pay ajo 2000,expense,generated
+market women dues 300 today,expense,generated
+paid 1000 for stall ticket,expense,generated
+revenue people collect 500 from me,expense,generated
+I settle task force 2000,expense,generated
+paid security man 1500,expense,generated
+I give the cleaner 700,expense,generated
+salary for my boy 30k,expense,generated
+I pay apprentice 5000,expense,generated
+paid keke to carry my load 1200,expense,generated
+spent 800 on okada to market,expense,generated
+loading fee 2500 paid,expense,generated
+I pay for waybill 4000,expense,generated
+delivery cost 1500,expense,generated
+bought nylon and tape 900,expense,generated
+I buy sachet bags for packaging,expense,generated
+bought charcoal 3500,expense,generated
+gas refill 9000,expense,generated
+I refill my cooking gas,expense,generated
+fuel for gen 7k,expense,generated
+I don buy petrol 5 litres,expense,generated
+paid light bill 6000,expense,generated
+I buy light token 5000,expense,generated
+water bill 1000,expense,generated
+bought 2 jerrycan water 400,expense,generated
+data subscription 3500 for business,expense,generated
+I buy airtime 1000 to call suppliers,expense,generated
+repaired my grinding machine 8500,expense,generated
+I don fix my sewing machine 4k,expense,generated
+paid carpenter to fix shop door,expense,generated
+"painted the shop, spent 18000",expense,generated
+bought a new padlock 2500,expense,generated
+I buy freezer 180k,expense,generated
+bought new table and chairs for customers,expense,generated
+I pay for shop signboard 15k,expense,generated
+printing of my flyers cost 6000,expense,generated
+paid for POS charges 150,expense,generated
+bank charge 52 naira,expense,generated
+I lose 2k give agent for withdrawal,expense,generated
+I buy 3 cup rice to cook for my food stall,expense,generated
+custom cloth material I buy 22k,expense,generated
+thread and buttons 1800,expense,generated
+bought relaxer and attachment for salon,expense,generated
+I buy new clipper 12k,expense,generated
+spare part cost me 9500,expense,generated
+phone screens bought from Lagos 75k,expense,generated
+I buy flour and sugar for cake,expense,generated
+bought 4 trays of egg for frying,expense,generated
+I buy groundnut oil 25 litres,expense,generated
+paid 3000 to the boy wey wash my containers,expense,generated
+I drop 20k for new goods,expense,generated
+money for goods don leave my account 54k,expense,generated
+"I don restock finish, 90k gone",expense,generated
+I bough 2 carton of milk,expense,generated
+payd rent for stall 25k,expense,generated
+baught kerosin 2000,expense,generated
+"abeg record am, I buy rice 40k",expense,generated
+note say I pay transport 600,expense,generated
+we bought 200 blocks mould material,expense,generated
+"goods wey I order, I don pay 33000",expense,generated
+"customer refund 2000, I give am back his money",expense,generated
+I return money to woman for bad fish 1500,expense,generated
+good evening sir,other,generated
+good afternoon,other,generated
+how far,other,generated
+how you dey,other,generated
+I dey fine,other,generated
+happy sunday,other,generated
+merry christmas,other,generated
+God bless your hustle,other,generated
+thanks my customer,other,generated
+no wahala,other,generated
+okay I will call you,other,generated
+I don hear you,other,generated
+please hold on,other,generated
+where are you,other,generated
+I dey shop,other,generated
+I don close for today,other,generated
+shop is closed tomorrow,other,generated
+I go open by 8,other,generated
+how much be tomato,other,generated
+wetin be price of one bag cement,other,generated
+do you sell garri,other,generated
+you get change for 1000,other,generated
+abeg reduce am,other,generated
+that price too much,other,generated
+last price how much,other,generated
+I no fit sell am for that price,other,generated
+nobody buy anything today,other,generated
+I never sell since morning,other,generated
+customer no gree buy,other,generated
+she said she will buy tomorrow,other,generated
+I wan buy fuel later,other,generated
+I go pay rent next month,other,generated
+I need to restock soon,other,generated
+supplier never bring the goods,other,generated
+the goods don arrive,other,generated
+my goods still dey road,other,generated
+fish don spoil,other,generated
+rain destroy my tomato,other,generated
+thief enter market yesterday,other,generated
+police dey road,other,generated
+traffic too much,other,generated
+light never come,other,generated
+generator don spoil,other,generated
+NEPA take light again,other,generated
+price of rice don go up,other,generated
+dollar don rise,other,generated
+the market go full on saturday,other,generated
+help me check my records,other,generated
+how much I make this week,other,generated
+show me my expenses,other,generated
+delete the last one,other,generated
+I make mistake,other,generated
+who owe me money,other,generated
+remind me to collect money from mama Ada,other,generated
+add new customer,other,generated
+can you speak pidgin,other,generated
+I no understand this app,other,generated
+send me the report,other,generated
+what can you do,other,generated
+my phone battery low,other,generated
+I want to travel on friday,other,generated
+my pikin no well,other,generated
+school fees time don reach,other,generated
+I tire today,other,generated
+heat too much,other,generated
+we go see tomorrow,other,generated
+the woman promise to come back,other,generated
+he ask for 3 bags but he never pay or carry am,other,generated
+i wan sell my old freezer,other,generated
+who get spare nylon,other,generated
+where I fit buy cheap onions,other,generated
+is the bank open,other,generated
+network no dey,other,generated
+transfer never show,other,generated
+the alert never enter,other,generated
+call the supplier for me,other,generated
+when market day be,other,generated
+abeg which day be today,other,generated
+I sell 3 bunch plantain 4500,sale,generated
+two people buy my bread this morning,sale,generated
+don sell the last gallon of palm oil,sale,generated
+"customer pick 2 crates, she pay half",sale,generated
+I make 7k from okrika clothes,sale,generated
+the school pay me for uniforms 60k,sale,generated
+one guy buy charger and earpiece,sale,generated
+I sell 4 keke tyre,sale,generated
+sold ice block 1200,sale,generated
+my buyer collect the 10 bags of charcoal and pay,sale,generated
+I sell moi moi 2500 today,sale,generated
+"she buy am on credit, na 3000",sale,generated
+"installed DSTV for a man, he pay 7k",sale,generated
+I buy 3 bunch plantain 3000,expense,generated
+collected goods from Alhaji and paid him 70k,expense,generated
+I don pay for the okrika bale 95k,expense,generated
+NEPA people collect 2000 from me,expense,generated
+I buy ice block 600 for my fish,expense,generated
+settled the mechanic 6500,expense,generated
+paid house boy for offloading,expense,generated
+I renew shop permit 5000,expense,generated
+bought 2 keke tyre for my delivery,expense,generated
+I pay the carpenter balance 3k,expense,generated
+stock up on biscuits 8000,expense,generated
+I give driver 3500 to bring my load,expense,generated
+I buy medicine for my goats 2200,expense,generated
+customer dey price the shoe,other,generated
+I never buy the new stock,other,generated
+she buy from another shop,other,generated
+my neighbour dey sell the same thing,other,generated
+I go sell am next week,other,generated
+how I fit increase my sales,other,generated
+market people dey do meeting,other,generated
+nobody pay me today,other,generated
+na how much I spend yesterday,other,generated
+the man wan collect credit again,other,generated
+my scale no dey correct,other,generated
+I don tire for this business,other,generated
+"abeg no vex, I go come back",other,generated
